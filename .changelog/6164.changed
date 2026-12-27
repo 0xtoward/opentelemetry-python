@@ -1,0 +1,1 @@
+- Improve `MetricsData.to_json()` performance by serializing metrics data points in a single JSON pass ([#6164](https://github.com/open-telemetry/opentelemetry-python/pull/6164))
